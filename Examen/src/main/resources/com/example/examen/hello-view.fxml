@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox alignment="CENTER" prefHeight="410.0" prefWidth="437.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.examen.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Pane prefHeight="335.0" prefWidth="372.0">
+      <children>
+         <Circle fx:id="Circulo" fill="#d30808" layoutX="70.0" layoutY="68.0" radius="56.0" stroke="BLACK" strokeType="INSIDE" />
+         <Rectangle fx:id="Rectangulo" arcHeight="5.0" arcWidth="5.0" fill="#2009b2" height="129.0" layoutX="159.0" layoutY="12.0" stroke="BLACK" strokeType="INSIDE" width="79.0" />
+         <Rectangle fx:id="Cuadrado" arcHeight="5.0" arcWidth="5.0" fill="#0ca10c" height="106.0" layoutX="271.0" layoutY="15.0" stroke="BLACK" strokeType="INSIDE" width="112.0" />
+         <TextField fx:id="LadoRadioBase" layoutX="44.0" layoutY="230.0" />
+         <TextField fx:id="Altura" layoutX="197.0" layoutY="230.0" />
+         <Button layoutX="21.0" layoutY="180.0" mnemonicParsing="false" onAction="#onCirculoclick" text="Mostrar Circulo" textFill="#d00c0c" />
+         <Button layoutX="140.0" layoutY="180.0" mnemonicParsing="false" onAction="#onRectanguloclick" text="Mostrar Rectágulo " textFill="#0970c9" />
+         <Button layoutX="271.0" layoutY="180.0" mnemonicParsing="false" onAction="#onCuadradoclick" text="Mostrar Cuadrado" textFill="#009420" />
+         <Button layoutX="172.0" layoutY="296.0" mnemonicParsing="false" onAction="#onAreaclick" text="Área" />
+         <Label fx:id="Resultado" layoutX="168.0" layoutY="261.0" text="Resultado..." />
+      </children>
+   </Pane>
+</VBox>
